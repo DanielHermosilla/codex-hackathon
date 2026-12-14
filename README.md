@@ -35,3 +35,9 @@ Prueba la cadena con el muñeco de paja al pie del templo. Mueve a Sael a un lad
 En **Solo** controlas a los dos y **Espacio** hace que ambos esquiven. **Esc** pausa la partida. En **Ajustes** puedes cambiar las teclas y consultar los controles de mando.
 
 Un juego de Geek Labs. [Créditos](CREDITS.md)
+
+## Desarrollo
+
+El [mapa del código](docs/architecture.md) enlaza cada parte del juego con sus archivos. Para preparar un cambio consulta las [reglas del equipo](docs/collaboration.md) y las [instrucciones de desarrollo](AGENTS.md).
+
+Desde la raíz, con Node 24 y las dependencias instaladas, ejecuta `npm test` para las pruebas de lógica y `npm run build` para comprobar la compilación. La verificación completa se ejecuta con `python3 scripts/validate.py`. Sus etapas están en [checks.toml](checks.toml).

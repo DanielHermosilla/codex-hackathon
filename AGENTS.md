@@ -33,6 +33,10 @@ Para tareas ordinarias usa los perfiles `ajustes`, `implementador`, `correccione
 
 Cada sesión aplica las skills pertinentes a su tarea. La revisión independiente usa `code-review`, las pruebas de navegador usan `playwright-best-practices` y los cambios en render o físicas pasan por `threejs-trampas`.
 
+## Verificación por tarea
+
+Para reproducir un problema de controles, anota el modo de juego, el dispositivo y la secuencia de entradas. Si afecta a una regla, cubre el caso en `tests/unit/`. Si depende de la ventana, el foco o el navegador, consulta `tests/browser/`. Indica qué comprobaciones de [checks.toml](checks.toml) llegaron a ejecutarse.
+
 ## Code Review Rules
 
 - En el movimiento o en otras reglas del juego, señala el acceso directo al DOM, al reloj real o al azar global cuando impida probar un resultado. Pasa el tiempo, la entrada o la semilla desde el código que coordina el cuadro.
